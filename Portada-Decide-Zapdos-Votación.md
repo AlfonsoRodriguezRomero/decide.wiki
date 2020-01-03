@@ -8,13 +8,15 @@
 
 ## Nombres de los miembros del equipo
 
-* [Ángel Gonzalez, Alberto](https://github.com/Papelandrusca)
-* [Elena Fernández, Fco Javier](https://github.com/javierelena94)
-* [Hinojo García, Daniel](https://github.com/danielhingar)
-* [Rodriguez Romero, Alfonso Manuel](https://github.com/AlfonsoRodriguezRomero)
-* [Rondán Domínguez, Lorenzo](https://github.com/LorenRD)
+* [Ángel Gonzalez, Alberto](https://github.com/Papelandrusca) - 10
+* [Elena Fernández, Fco Javier](https://github.com/javierelena94) - 10
+* [Hinojo García, Daniel](https://github.com/danielhingar) - 10
+* [Rodriguez Romero, Alfonso Manuel](https://github.com/AlfonsoRodriguezRomero) - 10
+* [Rondán Domínguez, Lorenzo](https://github.com/LorenRD) - 10
 
-
+## Enlaces de interés
+* [Repositorio](https://github.com/AlfonsoRodriguezRomero/decide)
+* [Sistema desplegado](http://decide-zapdos-votacion.herokuapp.com/admin) (Credenciales: decide/passdecide)
 
 
 
