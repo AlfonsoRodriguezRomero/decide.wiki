@@ -8,11 +8,13 @@
 
 ## Nombres de los miembros del equipo
 
-*
-*
-*
-*
-*
+* [Ángel Gonzalez, Alberto](https://github.com/Papelandrusca)
+* [Elena Fernández, Fco Javier](https://github.com/javierelena94)
+* [Hinojo García, Daniel](https://github.com/danielhingar)
+* [Rodriguez Romero, Alfonso Manuel](https://github.com/AlfonsoRodriguezRomero)
+* [Rondán Domínguez, Lorenzo](https://github.com/LorenRD)
+
+
 
 
 
