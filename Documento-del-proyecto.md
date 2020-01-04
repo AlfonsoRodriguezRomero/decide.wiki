@@ -142,6 +142,7 @@ _Figura 8: Estado incidencia_
 
 
 ![](https://i.imgur.com/GkwbZDL.png)
+
 _Figura 9: Incidencia cerrada_
 
 ### Conclusiones y trabajo futuro
