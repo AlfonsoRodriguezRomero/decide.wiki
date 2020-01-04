@@ -1,8 +1,8 @@
 **Índice**
 
-* Portada
-* Documento de proyecto 
-* Resumen ejecutivo
+* [Portada](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Portada-Decide-Zapdos-Votaci%C3%B3n)
+* [Documento del proyecto](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto)
+* [Resumen ejecutivo](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#resumen)
 * Descripción del sistema
 * Entorno de desarrollo
 * Gestión de incidencias
