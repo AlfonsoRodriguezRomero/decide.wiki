@@ -1,0 +1,1 @@
+# Bienvenidos a la Wiki de Decide Zapdos Votación
