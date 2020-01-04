@@ -1,5 +1,5 @@
 ### Resumen
-Desde Decide-Zapdos-Votación nos hemos enfrentado a la mejora del módulo de votación, tanto a la parte de interfaz de usuario como añadiendo nuevas funcionalidades que hemos considerado útiles. Estas mejoras funcionales potencian el uso de la plataforma ya que hacen más intuitiva la misma para el usuario como aportan soluciones a las necesidades que no estaban cubiertas anteriormente.
+Desde _Decide-Zapdos-Votación_ nos hemos enfrentado a la mejora del módulo de votación, tanto a la parte de interfaz de usuario como añadiendo nuevas funcionalidades que hemos considerado útiles. Estas mejoras funcionales potencian el uso de la plataforma ya que hacen más intuitiva la misma para el usuario como aportan soluciones a las necesidades que no estaban cubiertas anteriormente.
 
 Hemos añadido una nueva interfaz de listado de votaciones, una nueva interfaz de creación de votaciones y preguntas para las mismas, la posibilidad de establecer una hora de inicio y fin de una votación, la opción de varias preguntas en una votación, y la opción de votación múltiple y la opción de clasificar por género al votante, con la opción de sexo en la votación.
 
@@ -20,3 +20,35 @@ Todo esto no hubiese sido posible sin la coordinación con los demás subsistema
 Durante el desarrollo del proyecto tanto por petición propia como por parte de los otros equipos nos hemos integrado con el fin de realizar exitosamente los incrementos identificados con:
 
 * [Decide-Zapdos-Postprocesado](https://github.com/raurodmen1997/decide): Realización de las tareas de votación múltiple con diferentes pesos y varias preguntas en la misma votación
+
+### Entorno de desarrollo
+
+En _Decide-Zapdos-Votación_ se ha trabajado de una única forma, siempre se ha trabajado en local para las tareas de desarrollo, usando el sistema operativo **UBUNTU 16.04** cada uno de sus miembros, ya bien en una máquina virtual o mediante una partición de disco duro, a elección de cada uno.
+
+**PASOS PARA EJECUTAR DECIDE EN DESARROLLO**
+
+Para configurar el proyecto, podremos crearnos un fichero _local_settings.py_ basado en el
+_local_settings.example.py_, donde podremos configurar la ruta de nuestras apps o escoger que módulos
+ejecutar.
+
+Una vez hecho esto, será necesario instalar las dependencias del proyecto, las cuales están en el fichero
+_requirements.txt_:
+
+`pip install -r requirements.txt`
+
+Tras esto tendremos que crearnos nuestra base de datos con postgres:
+
+`sudo su - postgres`
+`psql -c "create user decide with password 'decide'"`
+`psql -c "create database decide owner decide"`
+
+Entramos en la carpeta del proyecto (cd decide) y realizamos la primera migración para preparar la base de
+datos que utilizaremos:
+
+`./manage.py migrate`
+`./manage.py createsuperuser`
+
+Por último, ya podremos ejecutar el módulos o módulos seleccionados en la configuración de la siguiente
+manera:
+
+`./manage.py runserver`
