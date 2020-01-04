@@ -9,6 +9,6 @@
 * Gestión del código fuente
 * Gestión de la construcción e integración continua
 * Gestión de liberaciones, despliegue y entregas
-* Ejercicio de propuesta de cambio
+* [Ejercicio de propuesta de cambio](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#ejercicio-de-propuesta-de-cambio)
 * [Conclusiones y trabajo futuro](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro)
 * [Diario del equipo](https://github.com/AlfonsoRodriguezRomero/decide/blob/master/Diario%20del%20Equipo.md)
