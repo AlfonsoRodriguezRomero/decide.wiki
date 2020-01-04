@@ -15,8 +15,9 @@
 * [Rondán Domínguez, Lorenzo](https://github.com/LorenRD) - 10
 
 ## Enlaces de interés
-* [Repositorio](https://github.com/AlfonsoRodriguezRomero/decide)
-* [Sistema desplegado](http://decide-zapdos-votacion.herokuapp.com/admin) (Credenciales: decide/passdecide)
-
+* [Diario del equipo](https://github.com/AlfonsoRodriguezRomero/decide/blob/master/Diario%20del%20Equipo.md)
+* [Repositorio propio](https://github.com/AlfonsoRodriguezRomero/decide)
+* [Sistema propio desplegado](http://decide-zapdos-votacion.herokuapp.com/admin) (Credenciales: decide/passdecide)
+* [Repositorio Zapdos](https://github.com/LorenRd/decide)
 
 
