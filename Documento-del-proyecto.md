@@ -10,7 +10,8 @@ Todo esto no hubiese sido posible sin la coordinación con los demás subsistema
 | Miembro del equipo | Horas | Commits | LoC | Tests | Issues | Incremento |
 |--------------------|-------|---------|-----|-------|--------|------------|
 |[Rondán Domínguez, Lorenzo](https://github.com/LorenRD) | xxx | yyy | zzz | kkk | jjj | iii |
-
+|--------------------|-------|---------|-----|-------|--------|------------|
+|[Rodriguez Romero, Alfonso Manuel](https://github.com/AlfonsoRodriguezRomero) | xxx | yyy | zzz | kkk | jjj | iii |
 **INTEGRACIÓN CON OTROS EQUIPOS**
 Durante el desarrollo del proyecto tanto por petición propia como por parte de los otros equipos nos hemos integrado con el fin de realizar exitosamente los incrementos identificados con:
 
