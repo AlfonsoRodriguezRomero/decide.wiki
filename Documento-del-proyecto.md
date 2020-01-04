@@ -21,6 +21,30 @@ Durante el desarrollo del proyecto tanto por petición propia como por parte de 
 
 * [Decide-Zapdos-Postprocesado](https://github.com/raurodmen1997/decide): Realización de las tareas de votación múltiple con diferentes pesos y varias preguntas en la misma votación
 
+### Visión global del proceso de desarrollo
+
+
+Para el correcto desarrollo del proyecto de la asignatura, tomamos como principales entregables los 3 milestones principales (M1, M2, M3). En la reunión para la identificación de cambios y para la posterior asignación de estos cambios a los respectivos miembros del equipo. Estos cambios son válidos para todos los milestones y deben desarrollarse de tal manera que para el M3 todos los cambios estén implementados de manera funcional y correcta.
+
+La base de la organización que hemos considerado, implica la asignación de un solo incremento funcional a cada uno de los miembros que componen el grupo. Para esta asignación contamos con mas incrementos funcionales definidos que los miembros que conforman el equipo. Puesto que hay mas incrementos que miembros del equipo de desarrollo, un miembro responsable de una tarea puede abandonar su tarea, con previo aviso a los integrantes del equipo, y escoger otro de los incrementos (o tareas) que hay definidos. Estos incrementos “sobrantes” serán destinados a los integrantes cuyas líneas de código o implicación no sean suficientes. 
+
+La asignación de una tarea no implica que el único interesado en esa tarea será el miembro al que se le fue asignada, solo implica que el miembro del equipo al que se le asignó esa tarea es el responsable final del correcto funcionamiento de la misma. Como ya se mencionó en el acta de constitución del equipo de desarrollo, todos los miembros del equipo de desarrollo deben prestar ayuda al resto de miembros si así fuera necesario, pudiendo dedicar tiempo a tareas que no son las que uno tiene asignadas.
+
+A continuación se presentan los incrementos de las que es responsable cada miembro del equipo:
+- __Interfaz mas amigable e intuitiva:__ Daniel Hinojo García
+- __Votación con preferencia (definir ordenación):__ Francisco Javier Elena 
+- __Varias preguntas en una misma votación:__ Alfonso
+- __Añadir campo hombre/mujer:__ Alberto Ángel González
+- __Añadir fin programado a una votación:__ Lorenzo
+
+El encargado de cada incremento tiene que velar por la finalización del incremento dentro de los plazos establecidos, pero no es el único que puede trabajar en él. De esta manera, los miembros con mas carga podrán realizar mas trabajo si es necesario.
+
+Las asignaciones se han realizado mediante consenso entre todos los miembros del grupo, teniendo así el asignado la posibilidad tanto de elegir tarea como de rechazar una tarea con la que no esté de acuerdo o no esté muy familiarizado con ese tipo de implementación y prefiera otra. Las tareas pueden rechazarse por diversos motivos, pero no es recomendable esta práctica puesto que puede afectar a la organización general del equipo o causar un desbalance entre carga de cada uno de los miembros. Cada miembro del equipo tiene que tener asignada al menos una tarea que corresponda a un incremento funcional.
+
+En cuanto a la documentación del proyecto, todos los miembros del equipo son responsables de tener esta documentación finalizada, revisada y validada a tiempo para su entrega. La documentación se considerará responsabilidad de todos los miembros, aunque cada miembro tiene asignada una parte de la misma para facilitar la organización y la realización del trabajo. Una vez que se finaliza una tarea de documentación asignada a un miembro, los demás integrantes del equipo deben revisarla con el fin de detectar posibles errores para su posterior corrección.
+
+Puede consultarse en el Diario de equipo la lista de incidencias y el cómputo de horas desglosadas por miembro.
+
 ### Entorno de desarrollo
 
 En _Decide-Zapdos-Votación_ se ha trabajado de una única forma, siempre se ha trabajado en local para las tareas de desarrollo, usando el sistema operativo **UBUNTU 16.04** cada uno de sus miembros, ya bien en una máquina virtual o mediante una partición de disco duro, a elección de cada uno.
