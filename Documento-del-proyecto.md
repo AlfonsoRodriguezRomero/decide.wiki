@@ -58,7 +58,7 @@ manera:
 ### Conclusiones y trabajo futuro
 Tras haber llegado a la finalización de este proyecto, podemos catalogar el mismo como una experiencia enriquecedora. Nos ha permitido ahondar ya no sólo en diferentes frameworks y tecnologías, sino en las habilidades y procesos que dan soporte a la ingeniería del software.
 
-En primer lugar, destacamos el aprendizaje del uso de las distintas herramientas que hemos utilizado durante el desarrollo del proyecto. Hemos aprendido una forma de organización eficiente en **GitHub**, a desarrollar un proyecto con el framework de **Django **y a desplegar un proyecto en un servidor de aplicaciones como **Heroku**. También hemos podido explorar las habilidades que **Docker **nos brinda. En definitiva, un conjunto de herramientas que actualmente cuenta con relevancia en nuestro sector.
+En primer lugar, destacamos el aprendizaje del uso de las distintas herramientas que hemos utilizado durante el desarrollo del proyecto. Hemos aprendido una forma de organización eficiente en **GitHub** , a desarrollar un proyecto con el framework de **Django** y a desplegar un proyecto en un servidor de aplicaciones como **Heroku** . También hemos podido explorar las habilidades que **Docker** nos brinda. En definitiva, un conjunto de herramientas que actualmente cuenta con relevancia en nuestro sector.
 
 En segundo lugar, el factor humano. Hemos aprendido a desarrollar proyecto un software de dimensiones considerables, desarrollando competencias como la comunicación y coordinación. Ejemplo de ello es la creación de subgrupos con integrantes de cada módulo que reúne a personas encargadas de una funcionalidad común (como por ejemplo, la traducción, el diseño o la coordinación).
 
