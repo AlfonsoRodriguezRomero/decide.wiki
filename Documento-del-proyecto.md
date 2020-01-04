@@ -60,16 +60,46 @@ manera:
 Se va a describir el proceso de realización de la tarea _Añadir fin/inicio programado a votación_, tarea que se ha realizado con anterioridad.
 
 **Paso 1: Abrir la incidencia correspondiente**
+
 Para empezar, debemos abrir una incidencia que refleje la necesidad de un cambio en el sistema, tal y como se refleja en la Figura 1. Esta debe ser clara y seguir el formato establecido en [Plantilla de Incidencias internas](https://github.com/AlfonsoRodriguezRomero/decide/issues/new?assignees=&labels=&template=issue-template.md&title=%5BBUG%2FREQUEST%5D+-++TITLE).
+
+![](https://i.imgur.com/FC53QMk.png)
+_Figura 1 : Creación de incidencias_
 
 Una vez abierta la incidencia se le asignará a un miembro del equipo (Figura 2), se le pondrán las etiquetas oportunas (Figura 3), y se le asignará la incidencia al proyecto (Figura 4).
 
+![](https://i.imgur.com/3CKsOCj.png)
+
+_Figura 2: Asignación de miembros_
+
+
+![](https://i.imgur.com/4wglYzK.png)
+
+_Figura 3: Asignación de etiquetas_
+
+
+![](https://i.imgur.com/Agj3A5P.png)
+
+_Figura 4: Asignación de proyecto_
+
+
 **Paso 2: Aceptación y comienzo de la incidencia**
+
 Una vez creada la incidencia esta se incorpora automáticamente al _product backlog_ (Columna TO-DO) (Figura 5). 
+
+![](https://i.imgur.com/Ye27gzy.png)
+
+_Figura 5: Tablero de proyecto_
+
 
 Una vez el desarrollador empiece la tarea deberá moverla a la columna _Work in progress_ (Figura 6).
 
+![](https://i.imgur.com/ztKteIU.png)
+
+_Figura 6: WIP_
+
 **Paso 3: Resolución**
+
 Para proceder a resolver la incidencia, el asignado deberá descargarse la última versión de la rama _develop_ mediante:
 
 `$ git pull origin develop`
@@ -81,6 +111,10 @@ Una vez descargado la ultima versión de esta rama deberá crearse una nueva ram
 `$ git push origin loren-develop`
 
 Ahora, el encargado está preparado para comenzar a cambiar el código necesario para resolver la incidencia. Para ello usará Atom, el entorno de desarrollo configurado por defecto en nuestra máquina virtual, visible en la Figura 7. En este caso específico, se harán los cambios necesarios para traducir al completo el archivo _models.py_:
+
+![](https://i.imgur.com/0GaV23l.png)
+
+_Figura 7: Atom_
 
 
 Una vez se haya probado que la incidencia está realizada y funciona correctamente el encargado ahora subirá a su rama los cambios mediante la realización de un commit. Para ello, se seguirá la plantilla definida en Guía de los commits así como las directrices allí marcadas. Se ejecutarán entonces los siguientes comandos:
@@ -99,8 +133,16 @@ $ git checkout develop
 ```
 
 **Paso 4: Cierre de la incidencia**
+
 Una vez resuelta la incidencia, el encargado deberá cerrar la incidencia (Figura 8). Una vez cerrada la incidencia se moverá a la columna _DONE_ automaticamente y ya se dará por concluida la misma (Figura 9).
 
+![](https://i.imgur.com/CioU3WG.png)
+
+_Figura 8: Estado incidencia_
+
+
+![](https://i.imgur.com/GkwbZDL.png)
+_Figura 9: Incidencia cerrada_
 
 ### Conclusiones y trabajo futuro
 Tras haber llegado a la finalización de este proyecto, podemos catalogar el mismo como una experiencia enriquecedora. Nos ha permitido ahondar ya no sólo en diferentes frameworks y tecnologías, sino en las habilidades y procesos que dan soporte a la ingeniería del software.
