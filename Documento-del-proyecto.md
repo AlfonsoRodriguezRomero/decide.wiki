@@ -17,6 +17,7 @@ Todo esto no hubiese sido posible sin la coordinación con los demás subsistema
 
 
 **INTEGRACIÓN CON OTROS EQUIPOS**
+
 Durante el desarrollo del proyecto tanto por petición propia como por parte de los otros equipos nos hemos integrado con el fin de realizar exitosamente los incrementos identificados con:
 
 * [Decide-Zapdos-Postprocesado](https://github.com/raurodmen1997/decide): Realización de las tareas de votación múltiple con diferentes pesos y varias preguntas en la misma votación
