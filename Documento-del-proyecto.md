@@ -21,6 +21,9 @@ Durante el desarrollo del proyecto tanto por petición propia como por parte de 
 
 * [Decide-Zapdos-Postprocesado](https://github.com/raurodmen1997/decide): Realización de las tareas de votación múltiple con diferentes pesos y varias preguntas en la misma votación
 
+
+* [Decide-Zapdos-Censo](https://github.com/pedcobram/decide): Desde Censo se nos solicitó implementar un metodo que devolviese todas las preguntas del sistema.
+
 ### Visión global del proceso de desarrollo
 
 
