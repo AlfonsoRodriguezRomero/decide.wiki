@@ -84,6 +84,29 @@ manera:
 
 `./manage.py runserver`
 
+### Gestión de la construcción e integración continua
+**PROCESO DE INTEGRACIÓN CONTINUA Y HERRAMIENTAS**
+Para la construcción e integración continua, en _Decide-Zapdos-Votación_ hemos decidido utilizar _Travis CI_ integrado con _Codacy_ mediante la variable `CODACY_PROJECT_TOKEN` definida en la configuración de _Travis CI_.
+Para la integración de _Travis CI_ en el proyecto de _Decide-Zapdos-Votación_ se ha utilizado la cuenta de _travis-ci.org_ del miembro del equipo Alfonso Manuel Rodríguez Romero, que ha conectado su cuenta de GitHub con dicha herramienta, debido a que el repositorio usado por el equipo pertenece a la cuenta de dicho integrante.
+El equipo ha decidido que sólo se integrará con _Travis CI_ el contenido de la rama _master_, debido a que en ella se encuentra configurado correctamente el archivo _settings.py_ con la información para que se pueda desplegar en _Heroku_.
+Cada vez que se realice un commit en la rama _master_, _Travis CI_ podrá detectar dicho commit y realizará una _build_ utilizando el archivo _travis.yml_, configurado según lo acordado anteriormente.
+**INDICADORES DE CALIDAD**
+Para que se considere que el código realizado es de calidad, la _build_ realizada por _Travis CI_ debe señalar el resultado _passed_ y en _Codacy_ debe tener un 70% de aprobación en _Codacy_.
+
+### Gestión de liberaciones, despliegue y entregas
+**PROCESO PARA LAS LIBERACIONES, DESPLIEGUE Y ENTREGAS**
+El equipo de _Decide-Zapdos-Votación_ ha decidido que se usará la rama _master_ para reunir antes de los _milestones_ el trabajo realizado por los integrantes del equipo en la rama _develop_ así como en sus ramas hijas, cada una utilizada por un miembro desarrollador.
+Antes de realizar el _merge_ en la rama _master_ se deberá decidir si los cambios se suben a la misma o si se dejan en la rama original, debido a que tal vez existan tareas que no se puedan completar por diversos motivos o que su integración con el resto no esté totalmente definida.
+De esta manera, previamente al _milestone_ definitivo, se han decidido fechas para la finalización de las tareas del proyecto, siendo estas el lunes 6 de enero para las funcionalidades y el domingo 12 de enero para los documentos y los tests.
+El despliegue de la aplicación se hace en _Heroku_ a través de _Travis CI_, utilizando solamente el contenido de la rama _master_. La aplicación de _Heroku_ se encuentra en la dirección https://decide-zapdos-votacion.herokuapp.com/admin, desde la cual se puede acceder usando el usuario “decide” y la contraseña “passdecide”
+**POLÍTICA DE NOMBRADO E IDENTIFICACIÓN DE LOS ENTREGABLES**
+_Decide-Zapdos-Votación_ ha decidido utilizar el siguiente formato para el nombrado de los entregables: ` decide-zapdos-votacion-YYYY-vX.Z `
+•	YYYY indica el año de liberación del entregable.
+•	vX.Z indica la versión del entregable, siendo X el _milestone_ y Z los cambios de carácter medio.
+Un ejemplo de formato podría ser `decide-zapdos-votacion-2019-v3.0`, siendo este el entregable realizado en el año 2019 para el _milestone_ 3.
+**LICENCIAS**
+El proyecto del que hereda usa la licencia de _GNU Affero General Public License v3.0_, no se ha usado ningún otro componente que necesite licencia en el proyecto.
+
 ### Ejercicio de propuesta de cambio
 Se va a describir el proceso de realización de la tarea _Añadir fin/inicio programado a votación_, tarea que se ha realizado con anterioridad.
 
