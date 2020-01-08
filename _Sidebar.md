@@ -4,6 +4,7 @@
 * [Documento del proyecto](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto)
 * [Resumen ejecutivo](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#resumen)
 * Descripción del sistema
+* [Visión global del proceso de desarrollo](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#visi%C3%B3n-global-del-proceso-de-desarrollo)
 * [Entorno de desarrollo](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#entorno-de-desarrollo)
 * Gestión de incidencias
 * [Gestión del código fuente](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#gesti%C3%B3n-del-c%C3%B3digo-fuente)
