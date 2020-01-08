@@ -7,8 +7,8 @@
 * [Entorno de desarrollo](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#entorno-de-desarrollo)
 * Gestión de incidencias
 * [Gestión del código fuente](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente)
-* Gestión de la construcción e integración continua
-* Gestión de liberaciones, despliegue y entregas
+* Gestión de la construcción e integración continua (https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
+* Gestión de liberaciones, despliegue y entregas (https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#gesti%C3%B3n-de-liberaciones-despliegue-y-entregas)
 * [Ejercicio de propuesta de cambio](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#ejercicio-de-propuesta-de-cambio)
 * [Conclusiones y trabajo futuro](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro)
 * [Diario del equipo](https://github.com/AlfonsoRodriguezRomero/decide/blob/master/Diario%20del%20Equipo.md)
