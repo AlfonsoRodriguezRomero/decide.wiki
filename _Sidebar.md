@@ -3,7 +3,7 @@
 * [Portada](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Portada-Decide-Zapdos-Votaci%C3%B3n)
 * [Documento del proyecto](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto)
 * [Resumen ejecutivo](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#resumen)
-* Descripción del sistema
+* [Descripción del sistema](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#descripción-del-sistema)
 * [Visión global del proceso de desarrollo](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#visi%C3%B3n-global-del-proceso-de-desarrollo)
 * [Entorno de desarrollo](https://github.com/AlfonsoRodriguezRomero/decide/wiki/Documento-del-proyecto#entorno-de-desarrollo)
 * Gestión de incidencias
