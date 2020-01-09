@@ -98,6 +98,26 @@ manera:
 
 `./manage.py runserver`
 
+### GESTIÓN DE INCIDENCIAS
+
+Para la gestión de incidencias decidimos seguir la siguiente estrategia. Para las incidencias internas, usamos la herramienta que nos ofrecía Github, más concretamente utilizamos el tablero de nuestro repositorio, es decir, el que habíamos forkeado del repositorio común de grupo Zapdos. El primer paso fue establecer una plantilla para que todas las incidencias siguieran la misma estructura, donde primeramente había que diferenciar entre petición o bug. 
+
+Si la evidencia que queríamos crear consistía en una petición, había que especificar un título con el que identificar rápidamente lo que se estaba solicitando. Además, debíamos escribir una descripción detallada de la petición en cuestión y añadir una propuesta de solución. Una vez definido todo lo anterior, se asignaba a un responsable dentro de nuestro grupo de votación y se añadía una etiqueta que especificará el tipo de incidencia más allá de bug o petición. También se agregaba una etiqueta especificando la prioridad de la incidencia la cual podía ser alta, media o baja.
+
+Si la incidencia consistía en un bug la plantilla debía ser rellenada con un título al igual que en las peticiones, además se incluía una descripción de cómo se produjo dicho bug para así poder ser replicado por algún otro miembro responsable de dicha incidencia. Por otro parte, debía incluirse los parámetros de configuración con los cuales sucedió la susodicha. Del mismo modo que en las peticiones, los bug debían ser asignado a un miembro que fuese responsable de la misma y el autor de la incidencia debía proponer una solución que estuviese encaminada en hallar la resolución. 
+
+Al crear una incidencia en ambos casos, se establecía un estado de abierto en el cual la incidencia no había sido resuelta y se está procediendo a resolver. Una vez solventada, debía añadirse dentro de la incidencia cuál fue la solución y cerrarla para que todos los miembro pudieran ser conocedores de dicho estado y que pudiese ser consultada en caso de que se produjese el mismo problema.
+
+Link incidencias internas: https://github.com/AlfonsoRodriguezRomero/decide/issues
+
+Para la incidencias externas, la estrategia a seguir estaba muy relacionada con la estrategia de las incidencias internas de nuestro grupo ya que usamos una plantilla similar, en la que además se especificaba al grupo al que iba dirigido dicha incidencia.
+
+Los pasos a seguir para crear una incidencia son los siguientes: primero abrir el  repositorio en el cual queramos crearla, dependiendo si es interna o externa. Una vez en el repositorio, pulsamos sobre la pestaña de issues y le damos al botón ‘New issue’. Después de esto, podremos ver que tenemos añadida una plantilla y solo tendremos que pulsar en ‘Get Started’ para proceder a rellenar dicha plantilla como indicamos anteriormente. Una vez se hayan completado todos los apartados sólo tendremos que pulsar en ‘Submit’ y ya estaría publicada nuestra incidencia. Esto deberemos hacerlo cuando tengamos un problema que no podamos resolver, cuando nos encontremos con un bug de algo que debería funcionar pero en dicho caso está dando algún problema, cuando necesitemos alguna información o código o ante cualquier otra petición que requiera de colaboración.
+
+Una incidencia concreta de nuestro grupo fue por ejemplo cuando tuvimos un problema en el proceso de integración continua, que era el causante de no poder desplegar la aplicación en heroku. Para ellos se inició un proceso de incidencia, el cual comenzó con la creación de la misma por parte de Alfonso. Primero rellenó la plantilla antes descrita, especificando que se trataba de un bug y añadiendo una descripción para saber cuando se producía dicho bug. Además se adjuntó la traza de travis en la que se podía observar el fallo y se añadió una posible solución. Esta incidencia fue asignada a todo el grupo debido a su importancia ya que era una parte imprescindible del proyecto y se le adjudicó la tarjeta bug. Después de ser publicada, le llegó una notificación a todos los miembro para ser informados y se procedió a intentar resolverla. Una vez se supo cuál había sido el problema, se procedió a añadir la resolución en la incidencia la cual fue eliminar el fichero local_settings.py de la rama master, debido a que dicho fichero sobreescribe lo que aparezca en settings.py. Por último, se publicó la resolución y se cerró la incidencia.
+
+Link de la incidencia del ejemplo: https://github.com/AlfonsoRodriguezRomero/decide/issues/12
+
 ### Gestión del código fuente
 
 Con la intención de facilitar la evaluación, el repositorio contendrá las pruebas, documentos, ficheros de configuración y cualquier otro archivo de interés para el proyecto. Con el objetivo de evitar la redundancia y optimizar el espacio, los binarios, ficheros de carácter temporal o generables a partir de otros elementos ya existentes, quedarán excluidos del mismo.
