@@ -98,7 +98,7 @@ manera:
 
 `./manage.py runserver`
 
-### GESTIÓN DE INCIDENCIAS
+### Gestión de incidencias
 
 Para la gestión de incidencias decidimos seguir la siguiente estrategia. Para las incidencias internas, usamos la herramienta que nos ofrecía Github, más concretamente utilizamos el tablero de nuestro repositorio, es decir, el que habíamos forkeado del repositorio común de grupo Zapdos. El primer paso fue establecer una plantilla para que todas las incidencias siguieran la misma estructura, donde primeramente había que diferenciar entre petición o bug. 
 
