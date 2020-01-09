@@ -25,7 +25,8 @@ Durante el desarrollo del proyecto tanto por petición propia como por parte de 
 
 * [Decide-Zapdos-Censo](https://github.com/pedcobram/decide): Desde Censo se nos solicitó implementar un método que devolviese todas las preguntas del sistema. [Acuerdo de integración](https://drive.google.com/open?id=1FyGYzjGfEtxb0tjgtL2ZSVR8ZrsKhw3c)
 
-###Descripción del sistema
+### Descripción del sistema
+
 
 Empezaremos hablando de la arquitectura de nuestro sistema desarrollado, el cual se ha construido usando el framework de django siguiendo un patrón de modelo-vista-templates. Además se usa django rest framework, que nos permite crear una api de forma sencilla. Por otro lado, usamos como base de datos Postgres cuyo sistema de gestión de datos es relacional orientada a objetos, aunque django nos permite usar otras bases de datos como son mysql o sql. También hay que especificar que el sistema de decide está compuesto por diferentes módulos independientes los cuales funcionan independientemente y se conectan mediante llamadas a la api. Los módulos son los siguientes: base, auth, census,  voting, booth,  mixnet,  store,  postproc y visualizer.
 El lenguaje de programación empleado para el sistema es python aunque podría usarse otras alternativas como java. Django nos provee de plantillas genéricas para renderizar las vistas y así liberarnos de esta parte,  aunque también nos permite incluir templates escritos en django u otros frameworks enfocados en la parte de front-end tales como vue js, angularjs, react..En el caso de decide, a parte de las vistas genéricas también se incluye el framework vue js para dar un mejor acabado.
