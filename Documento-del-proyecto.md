@@ -7,7 +7,7 @@ Todo esto no hubiese sido posible sin la coordinación con los demás subsistema
 
 **INDICADORES DEL PROYECTO**
 
-| Miembro del equipo | Horas | Commits | LoC | Tests | Issues | Incremento |
+| Miembro del equipo | Horas | Commits | LoC | Tests | Issues* | Incremento |
 |--------------------|-------|---------|-----|-------|--------|------------|
 |[Rondán Domínguez, Lorenzo](https://github.com/LorenRD) | 57 | 37 | 718 | 3 | 25 | Vistas de pregunta, fecha y hora programada de votación |
 |[Rodriguez Romero, Alfonso Manuel](https://github.com/AlfonsoRodriguezRomero) | 46 | 35 | 169 | 3 | 1 | Varias preguntas en una votación |
@@ -15,6 +15,7 @@ Todo esto no hubiese sido posible sin la coordinación con los demás subsistema
 |[Elena Fernández, Fco Javier](https://github.com/javierelena94) | 38 | 2 | 30 | 1 | 1 | Votación por preferencia |
 |[Ángel Gonzalez, Alberto](https://github.com/Papelandrusca) | xxx | 6 | 178 | 4 | 1 | iii |
 
+(*) Corresponde al total de Issues creadas y resueltas.
 
 **INTEGRACIÓN CON OTROS EQUIPOS**
 
