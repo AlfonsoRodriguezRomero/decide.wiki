@@ -13,7 +13,7 @@ Todo esto no hubiese sido posible sin la coordinación con los demás subsistema
 |[Rodriguez Romero, Alfonso Manuel](https://github.com/AlfonsoRodriguezRomero) | 46 | 35 | 169 | 3 | 1 | Varias preguntas en una votación |
 |[Hinojo García, Daniel](https://github.com/danielhingar) | 55 | 9 | 450 | 5 | 4 | Mejora interfaz parte de votación, creación de formularios y nuevos métodos CRUD basados en formularios |
 |[Elena Fernández, Fco Javier](https://github.com/javierelena94) | 38 | 2 | 30 | 1 | 1 | Votación por preferencia |
-|[Ángel Gonzalez, Alberto](https://github.com/Papelandrusca) | xxx | 6 | 178 | 4 | 1 | iii |
+|[Ángel Gonzalez, Alberto](https://github.com/Papelandrusca) | 48 | 6 | 178 | 4 | 1 | Añadir campo escaños al modelo Question y añadir campo hombre/mujer al modelo QuestionOption |
 
 (*) Corresponde al total de Issues creadas y resueltas.
 
