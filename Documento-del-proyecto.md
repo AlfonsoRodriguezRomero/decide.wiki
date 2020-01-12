@@ -9,11 +9,11 @@ Todo esto no hubiese sido posible sin la coordinación con los demás subsistema
 
 | Miembro del equipo | Horas | Commits | LoC | Tests | Issues | Incremento |
 |--------------------|-------|---------|-----|-------|--------|------------|
-|[Rondán Domínguez, Lorenzo](https://github.com/LorenRD) | xxx | yyy | zzz | kkk | jjj | iii |
-|[Rodriguez Romero, Alfonso Manuel](https://github.com/AlfonsoRodriguezRomero) | xxx | yyy | zzz | kkk | jjj | iii |
-|[Hinojo García, Daniel](https://github.com/danielhingar) | xxx | yyy | zzz | kkk | jjj | iii |
-|[Elena Fernández, Fco Javier](https://github.com/javierelena94) | xxx | yyy | zzz | kkk | jjj | iii |
-|[Ángel Gonzalez, Alberto](https://github.com/Papelandrusca) | xxx | yyy | zzz | kkk | jjj | iii |
+|[Rondán Domínguez, Lorenzo](https://github.com/LorenRD) | 57 | 37 | 718 | 3 | 25 | Vistas de pregunta, fecha y hora programada de votación |
+|[Rodriguez Romero, Alfonso Manuel](https://github.com/AlfonsoRodriguezRomero) | xxx | 35 | 169 | 3 | 1 | iii |
+|[Hinojo García, Daniel](https://github.com/danielhingar) | 55 | 9 | 450 | 5 | 4 | iii |
+|[Elena Fernández, Fco Javier](https://github.com/javierelena94) | xxx | 2 | 30 | kkk | 0 | iii |
+|[Ángel Gonzalez, Alberto](https://github.com/Papelandrusca) | xxx | 6 | 178 | 4 | 1 | iii |
 
 
 **INTEGRACIÓN CON OTROS EQUIPOS**
